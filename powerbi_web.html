@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NITS Dashboard</title>
+
+<style>
+body{
+font-family: Arial;
+text-align:center;
+margin-top:80px;
+background:#f4f6f9;
+}
+
+button{
+padding:14px 28px;
+font-size:18px;
+background:#0078D4;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+#dashboard{
+display:none;
+margin-top:30px;
+}
+</style>
+
+<script>
+function openDashboard(){
+document.getElementById("dashboard").style.display="block";
+}
+</script>
+
+</head>
+
+<body>
+
+<h2>NITS Institute Dashboard</h2>
+
+<button onclick="openDashboard()">View Dashboard</button>
+
+<div id="dashboard">
+
+<iframe
+title="NITS Institute Dashboard"
+width="1100"
+height="600"
+src="https://app.powerbi.com/reportEmbed?reportId=ae43bc0f-a20d-4942-b2e1-796201c4acf2&autoAuth=true&ctid=4398c2fc-05c1-4a0b-a312-c86b714cbc9a"
+frameborder="0"
+allowFullScreen="true">
+</iframe>
+
+</div>
+
+</body>
+</html>
